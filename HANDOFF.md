@@ -5,6 +5,13 @@ Read this file first, then [PROJECT_RULES.md](PROJECT_RULES.md).
 Before you stop, add a signed entry in Australia/Perth time. Say who you are, what is done, what is half-done, what is next, and any decision. Sign with one tag: `[Claude]` `[ChatGPT]` `[OpenAI]` `[Jarvis]` `[Grok Bot]` `[Cursor]`.
 
 
+## 31 Dec 2026, 18:30 AWST — [Grok Bot]
+
+- Who: Grok Bot. Match archerycalendars.com PR #98: optional Club, Federation / governing body and Country on ScoreTool's account screen. Branch `cursor/scoretool-club-affiliation-0b92`, draft PR only, not merged. Cache v2026-12-31-1830-affiliation.
+- Done: `affiliation.js` adds Me > Account and the same fields on Me > Profile. Suggestions from known clubs and organisations (`data/affiliation_hints.json`), free text if the name is not listed, Skip for now. Signed-in load/save uses `public.archer_affiliations` and `save_archer_affiliation(p_club_name, p_club_id, p_federation, p_country)` so both apps show the same values. Club picks and saved club/federation names call the anonymous `record_club_demand` helper (no user id, email or IP). Sign-in, rankings, Lingkana and the paid-picker filter are unchanged.
+- Tests: affiliation_test 48/48 at 390x844 and 1280x800, profilelink 48/48, safety-smoke 17/17, next_rule 28/28, dropdowns closed, privacy scan pass.
+- Next: Nathe checks the preview and says go. Do not merge.
+
 ## 27 Dec 2026, 20:05 AWST — [Jarvis]
 
 - Who: Jarvis. Nathe t1676u–t1677u: anyone with an Archery Calendars profile should use that profile in ScoreTool. Branch `jarvis/archery-calendar-profile`, draft PR only, not merged. Cache v2026-12-27-1951-profilelink.
